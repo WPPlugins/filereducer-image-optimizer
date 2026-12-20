@@ -1,0 +1,13 @@
+.fixed .column-filereducer{width:260px}
+.fr-media-cell{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;font-size:12.5px}
+.fr-mc-row{display:flex;align-items:center;gap:8px}
+.fr-mc-pill{display:inline-flex;align-items:center;height:22px;padding:0 8px;border-radius:999px;background:rgba(16,185,129,.12);color:#059669;font-weight:700;font-variant-numeric:tabular-nums}
+.fr-mc-sizes{color:#50575e;font-variant-numeric:tabular-nums}
+.fr-mc-muted{color:#787c82}
+.fr-mc-err{color:#d63638;flex-basis:100%}
+.fr-mc-busy{display:inline-flex;align-items:center;gap:8px;color:#2271b1;font-weight:600}
+.fr-mc-spin{width:13px;height:13px;border-radius:50%;border:2px solid #c5d9ed;border-top-color:#2271b1;animation:fr-mc-spin 1s linear infinite}
+.fr-mc-link{border:0;background:none;padding:0;color:#2271b1;font-weight:600;cursor:pointer;text-decoration:underline}
+.fr-mc-link:hover{color:#135e96}
+.attachment-details .fr-media-cell,.compat-field-filereducer .fr-media-cell{padding-top:6px}
+@keyframes fr-mc-spin{to{transform:rotate(360deg)}}
